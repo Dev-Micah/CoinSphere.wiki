@@ -1,4 +1,4 @@
-** CoinSphere - Cryptocurrency Market Android Application.**
+**CoinSphere** - Cryptocurrency Market Android Application.**
 
 **CoinSphere** is a modern Android mobile app built using **Kotlin** and **Jetpack Compose**. It allows users to view **real-time cryptocurrency prices**, explore detailed coin information, and manage a list of their **favorite coins**. Designed with a clean UI and powered by reactive architecture, CoinSphere delivers a fast and smooth crypto tracking experience.
 
